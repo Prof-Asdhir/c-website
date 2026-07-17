@@ -1,0 +1,6 @@
+{
+  "name": "C and C++ Programming Tutor",
+  "description": "An interactive, visual learning platform for C and C++ programming with simulated memory, call stacks, flowcharts, and structures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
